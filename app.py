@@ -10,19 +10,16 @@ st.set_page_config(page_title="Research Desk", page_icon="🔎", layout="centere
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&display=swap');
 h1, h2, h3 {font-family: 'Fraunces', Georgia, serif !important;}
-.stApp {background: linear-gradient(#14213D 0 360px, #F7F9FC 360px);}
-header[data-testid="stHeader"] {background: transparent;}
 .block-container {padding-top: 3.5rem; max-width: 780px;}
-.hero {text-align: center; color: #fff; min-height: 230px;}
+.hero {text-align: center; background: #14213D; border-radius: 20px;
+  padding: 2.2rem 1.2rem; margin-bottom: 1rem;}
 .hero h1 {color: #fff; font-size: clamp(2.4rem, 8vw, 4rem); line-height: 1.1; margin: 0;}
 .hero span {background: linear-gradient(transparent 68%, #2F4BE0 68%);}
 .hero p {font-size: 1.1rem; color: #C9D3EE; margin: 1rem 0 0;}
-[data-testid="stForm"] {background: #fff; border: 1px solid #DCE3F2; border-radius: 20px;
-  padding: 1.6rem; box-shadow: 0 18px 40px rgba(20,33,61,.18);}
+[data-testid="stForm"] {border-radius: 20px; padding: 1.6rem;}
 textarea {font-size: 1.05rem !important;}
 .stButton button, .stDownloadButton button, .stFormSubmitButton button
   {min-height: 3rem; border-radius: 12px; font-weight: 600;}
-.st-key-report {background: #fff; border-radius: 16px;}
 </style>
 <div class="hero"><h1><span>Research Desk</span></h1>
 <p>Ask about any topic and get a clear report with links you can check.</p></div>""",
